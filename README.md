@@ -10,7 +10,7 @@ Offline, free, no accounts. Built for the Computer Organization course.
 
 ## Download
 
-Get **`BasicComputerStudio-Setup.exe`** from the [latest release](https://github.com/Ahshika/Basic-Computer-Studio/releases/latest).
+The Windows installer (`BasicComputerStudio-Setup.exe`) is being prepared and will be published on the [Releases](https://github.com/Ahshika/Basic-Computer-Studio/releases) page.
 
 - Windows 10 / 11, 64-bit
 - Per-user install, no admin rights needed, .NET runtime included
@@ -55,7 +55,7 @@ Tested with xUnit (196 core tests passing) and FlaUI desktop UI automation (5 UI
 
 ## Source code
 
-This repository is a showcase: it contains the documentation, screenshots and the installer release. The source code is kept private.
+This repository is a showcase: it contains the documentation and screenshots (and the installer, once released). The source code is kept private.
 
 ---
 Ahmed Hassan · [Portfolio](https://ahshika.github.io) · [GitHub](https://github.com/Ahshika)
