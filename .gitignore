@@ -1,0 +1,19 @@
+# Showcase repository: source code, builds and internal reports are never published here.
+src/
+tests/
+explain/
+artifacts/
+test-results/
+bin/
+obj/
+.ua/
+.understand-anything/
+*.exe
+*.dll
+*.pdb
+*.zip
+.env
+.env.*
+.vs/
+.vscode/
+Thumbs.db
